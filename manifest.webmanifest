@@ -1,0 +1,15 @@
+{
+  "name": "Spooky Cafe",
+  "short_name": "Spooky Cafe",
+  "description": "A cute, spooky cafe game for ages 7 and up.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f9a9ba",
+  "theme_color": "#f9a9ba",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
