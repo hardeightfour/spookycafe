@@ -14,3 +14,4 @@ Open `index.html` in a browser to play. There is nothing to install or build.
 - [x] 6. Players: up to six on one device, each with their own saved cafe
 - [x] 7. Paint and style: wall colours, wall patterns, shelves and countertops
 - [x] 8. Cafe codes: copy a cafe to another device
+- [x] 9. Home screen icon, and playing offline
